@@ -29,3 +29,9 @@ Le retour d'expérience nourrit d'autres approches : **Curve Pilot** pour l'héb
 ---
 
 *ANKS Labs — indépendant, expérimental. La visibilité d'un dépôt ne constitue pas en soi une licence open source ni une garantie de disponibilité d'un logiciel.*
+
+## Attribution / Paternité
+
+**Aniki Shad / ANKS Labs — Curve-Mini.** Si vous réutilisez les contributions originales d'ANKS Labs lorsque la licence le permet, merci de citer leur auteur et [le projet source](https://github.com/olivershadd-star/Curve-Mini). Respectez les licences et crédits des tiers. Cette mention ne change pas la licence du dépôt.
+
+If you reuse original ANKS Labs contributions where permitted, please credit **Aniki Shad / ANKS Labs** and link to the original project. Preserve third-party notices and applicable licences. This notice does not grant additional rights or change the project's licence.
